@@ -13,8 +13,8 @@
 #include <dt-bindings/regulator/richtek,rt5190a-regulator.h>
 
 / {
-	model = "TP-Link TL-7DR7230 Rev1.0 sp2";
-	compatible = "tplink,tl-7dr7230-rev1.0-sp2", "mediatek,mt7988d";
+	model = "TP-Link TL-7DR7230 v1";
+	compatible = "tplink,tl-7dr7230-v1", "mediatek,mt7988d";
 
 	aliases {
 		led-boot = &led_status_red;

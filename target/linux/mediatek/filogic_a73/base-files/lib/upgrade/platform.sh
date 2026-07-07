@@ -32,7 +32,8 @@ platform_do_upgrade() {
 	bananapi,bpi-r4-poe|\
 	bananapi,bpi-r4-pro|\
 	mediatek,mt7988a-rfb|\
-	tplink,tl-7dr7230-rev1.0-sp2|\
+	tplink,tl-7dr7230-v1|\
+        tplink,tl-7dr7230-v2|\
 	tplink,tl-7dr7299-v1)
 		fit_do_upgrade "$1"
 		;;
@@ -63,7 +64,8 @@ platform_check_image() {
 	bananapi,bpi-r4|\
 	bananapi,bpi-r4-poe|\
 	bananapi,bpi-r4-pro|\
-	tplink,tl-7dr7230-rev1.0-sp2|\
+	tplink,tl-7dr7230-v1|\
+	tplink,tl-7dr7230-v2|\
 	tplink,tl-7dr7299-v1)
 		[ "$(identify_magic_long "$magic")" != "fit" ] && {
 			echo "Invalid image type."
